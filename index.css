@@ -1,0 +1,41 @@
+body{
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+    background-image:url(https://i.pinimg.com/1200x/3f/9d/f7/3f9df7193f679ac0d491ccab92313849.jpg);background-repeat: no-repeat; background-position: center; background-size: cover;
+}
+
+p{
+    font-family: arial;
+    background-color: white;
+    text-align: center;
+}
+
+h1{
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+}
+
+.box{
+    background-color: white;
+    width: 60%;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #45a049; 
+    }
+
+
+
